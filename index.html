@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Grade Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Grade Tracker</h2>
+
+    <input type="text" id="studentName" placeholder="Student Name">
+    <input type="number" id="studentGrade" placeholder="Grade (0 - 100)">
+    <button id="addStudentBtn">Add Student</button>
+
+    <br><br>
+
+    <input type="text" id="searchInput" placeholder="Search student by name">
+
+    <h3>Students</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Grade</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="studentTableBody">
+        </tbody>
+    </table>
+
+    <h3 id="averageGrade">Average Grade: 0</h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
